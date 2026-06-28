@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraStore | Premium E-Commerce</title>
+    <meta name="description" content="Discover premium products with amazing discounts, detailed specifications, and a seamless shopping cart experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- App Header -->
+    <header class="app-header">
+        <div class="header-container">
+            <a href="#/" class="brand-logo" id="brand-logo">
+                <span class="logo-icon"><i class="fa-solid fa-bolt-lightning"></i></span>
+                <span class="logo-text">Aura<span class="highlight">Store</span></span>
+            </a>
+            
+            <nav class="nav-menu" aria-label="Main Navigation">
+                <a href="#/" class="nav-link active" id="nav-shop"><i class="fa-solid fa-bag-shopping"></i> Shop</a>
+                <a href="#/cart" class="nav-link" id="nav-cart">
+                    <i class="fa-solid fa-cart-shopping"></i> Cart
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="app" class="app-main-content">
+        <!-- Pages will be dynamically injected here -->
+        <div class="page-loading-shim">
+            <div class="spinner"></div>
+        </div>
+    </main>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- App Footer -->
+    <footer class="app-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-bolt-lightning"></i></span>
+                    <span class="logo-text">Aura<span class="highlight">Store</span></span>
+                </div>
+                <p class="footer-desc">Crafting premium shopping experiences with modern aesthetics and blazing fast performance.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-group">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#/">All Products</a></li>
+                    <li><a href="#/?category=beauty">Beauty</a></li>
+                    <li><a href="#/?category=fragrances">Fragrances</a></li>
+                    <li><a href="#/?category=furniture">Furniture</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                    <button type="submit" aria-label="Subscribe">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuraStore. All rights reserved. Designed for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Application Script -->
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
